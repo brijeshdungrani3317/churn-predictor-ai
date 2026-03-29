@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.pyc
+.DS_Store
+data/raw/*
+data/processed/*
+data/models/*.pkl
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/models/.gitkeep
